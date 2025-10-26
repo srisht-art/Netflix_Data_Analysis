@@ -1,0 +1,94 @@
+Netflix Data Analysis Project
+Objective
+The goal of this project is to analyze Netflix’s dataset to derive data-driven insights that can help identify:
+What type of content (Movies/TV Shows) dominates Netflix.
+Which genres, countries, and directors are most active.
+How content trends have evolved over time.
+How Netflix can use these insights to improve content strategy, marketing, and growth.
+
+Dataset
+Source: Netflix Titles Dataset
+Description: Contains information about all Movies and TV Shows available on Netflix, including:
+show_id: Unique ID for each title
+type: Movie or TV Show
+title: Name of the title
+director, cast: Creators and actors
+country: Origin country
+date_added: Date added to Netflix
+release_year: Year of release
+rating: Audience rating (e.g., TV-MA, PG, R)
+duration: Movie length or number of seasons
+listed_in: Genres
+description: Short summary
+
+Analysis Areas
+This project answers 20 key business and content-related questions across five categories:
+Content Strategy
+Movies vs TV Shows ratio
+Top global genres
+Titles by release year
+Top content-producing countries
+Trend of content added to Netflix
+
+User Demographics & Targeting
+Most frequent ratings
+Countries producing more mature (TV-MA) content
+Genres associated with TV Shows vs Movies
+U.S. vs Non-U.S. top genres
+Top genres in the last 3 years
+
+Talent Acquisition & Partnerships
+Top 10 directors with most Netflix titles
+Top 10 most frequent actors
+Most common director–genre pairs
+Titles with unknown directors/casts
+
+Duration & Engagement
+Average movie duration
+Most common number of TV show seasons
+Trend of average movie duration by year
+
+Content Launch Strategy
+Month-wise addition of titles
+Genre distribution across years
+Country–genre relationship
+
+Key Insights Summary
+Movies dominate Netflix with ~70% share.
+Drama, Comedy, and Documentaries are the top genres globally.
+USA, India, and UK lead in content production.
+TV-MA is the most common rating, showing Netflix’s focus on mature audiences.
+Average movie duration ≈ 100 minutes; most TV shows have 1–2 seasons.
+Netflix added the highest number of titles between 2018–2021.
+
+Recommendations
+Focus on regional productions in India, Japan, and Korea for growth.
+Invest more in Drama, Comedy, and Thriller content as they perform best globally.
+Encourage shorter movie formats (90–100 min) to match modern viewing patterns.
+Continue producing limited-series (1–2 seasons), which have high viewer completion rates.
+
+Project Structure
+Netflix_Data_Analysis/
+│
+├── netflix_analysis.ipynb        # Main Jupyter Notebook (with all code)
+├── Netflix_Data_Analysis.pdf     # Final PDF version for submission
+├── Netflix_Data_Analysis_Template_Full.docx  # Formatted A4 Word version
+├── plots/                        # Folder with all generated plots
+├── summary_tables/               # Folder with CSV summary tables
+├── netflix_outputs.zip           # Zipped outputs for submission
+└── README.md                     # Project overview and documentation
+
+Tools & Libraries
+Python
+Pandas – Data manipulation
+Matplotlib / Seaborn – Data visualization
+NumPy – Numerical operations
+re (Regex) – Duration parsing
+Jupyter Notebook / Google Colab – Code execution
+
+Submitted By
+
+Name: Shristi khanna
+Submission Date: 17th October 2025
+University Roll No: 1220438055
+Class Roll No: 49
